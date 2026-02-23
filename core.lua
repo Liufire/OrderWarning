@@ -1,3 +1,5 @@
+local addonName, addonTable = ...
+local L = addonTable.L
 local frame = CreateFrame("Frame")
 local warningFrame = nil
 local warningAnimGroup = nil
@@ -45,7 +47,7 @@ local function InitWarningUI()
     local warningText = warningFrame:CreateFontString(nil, "OVERLAY")
     warningText:SetFont(STANDARD_TEXT_FONT, 40, "OUTLINE")
     warningText:SetAllPoints(warningFrame)
-    warningText:SetText("|cFFFF0000这B坑你材料！|r")
+    warningText:SetText(L["WARNING_TEXT"])
 
     warningAnimGroup = warningFrame:CreateAnimationGroup()
     warningAnimGroup:SetLooping("REPEAT")

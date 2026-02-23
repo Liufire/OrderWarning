@@ -4,4 +4,7 @@
 ## Author: Liufire
 ## Dependencies: Blizzard_Professions
 
+Locales\enUS.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
 core.lua
