@@ -1,0 +1,7 @@
+## Interface: 120000
+## Title: Order Warning制造订单防坑材料
+## Notes: 制造订单防坑材料提示
+## Author: Liufire
+## Dependencies: Blizzard_Professions
+
+core.lua
